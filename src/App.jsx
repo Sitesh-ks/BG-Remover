@@ -78,11 +78,10 @@ export default function App() {
       <footer className="credit">
         Crafted by{" "}
         <a
-          href="https://instagram.com/berkindev"
           target="_blank"
           rel="noreferrer"
         >
-          @berkindev
+          @sks
         </a>
       </footer>
     </div>
